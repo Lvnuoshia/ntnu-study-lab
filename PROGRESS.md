@@ -20,13 +20,16 @@
 - 完成八種練習模式、attempt history、四級熟悉度、連續答對 mastery 與複習排程。
 - 完成學習紀錄 JSON 匯出／匯入、清除前 recovery 快照與 v1 無損 migration。
 - 修復限時模考本輪記錄、背景計時、考後統一計分與最高 100 分限制。
-- 完成 6 組 unittest、7 類 CLI 檢查、187 題資料契約與 JavaScript syntax 測試。
+- 完成 7 組 unittest、8 類 CLI 檢查、187 題資料契約、44px touch-target guard 與 JavaScript syntax 測試。
 - 完成桌面瀏覽器、390×844 與 375×667 iPhone viewport QA；主要 touch target 均至少 44px。
+- 建立公開 Repository：`https://github.com/Lvnuoshia/ntnu-study-lab`，使用乾淨公開歷史保留本機完整 Git 基準與個人機器資訊邊界。
+- 啟用 GitHub Pages Actions 自動部署，首次 workflow 成功；正式網站為 `https://lvnuoshia.github.io/ntnu-study-lab/`。
+- 正式站已驗證 187 題載入、選擇題批改、AI 答案 provenance、熟悉度與複習排程；iPhone viewport 無水平溢出。
+- 公開內容安全掃描通過；GitHub secret scanning 與 push protection 已啟用，官方 PDF／JPG 與 `.openai` 專案識別未公開。
 
 ## 進行中
 
-- 建立獨立公開 GitHub repository、Pages workflow 與正式網址驗證。
-- 將部署結果與第一版限制寫回 README／架構文件。
+- 無；v0.2.0 第一版整合與公開部署已完成。
 
 ## 待完成（高優先）
 

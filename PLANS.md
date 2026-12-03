@@ -106,7 +106,7 @@
 
 ## Phase 7 — 保存、同步與低成本部署
 
-狀態：GitHub Pages 公開版已獲授權並進入部署；跨裝置同步仍在後續規劃。
+狀態：GitHub Pages 公開版已完成並通過正式站驗證；跨裝置同步仍在後續規劃。
 
 建議分兩步：
 
@@ -115,7 +115,7 @@
 
 方案判斷：
 
-- GitHub Pages：v0.2.0 採用；靜態簡單、可自動部署，但沒有私密同步後端。
+- GitHub Pages：v0.2.0 已採用，正式網址為 `https://lvnuoshia.github.io/ntnu-study-lab/`；靜態簡單、可自動部署，但沒有私密同步後端。
 - Vercel Hobby：個人靜態部署方便，免費方案有使用上限；同步仍需資料庫與驗證。
 - Cloudflare Pages／Workers：靜態資產免費額度與 edge backend 整合較順，適合作為目前優先候選。
 - 任何方案都不把秘密金鑰放前端；正式上線前另做 threat model 與備份還原演練。

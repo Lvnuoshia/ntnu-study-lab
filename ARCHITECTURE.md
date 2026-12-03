@@ -80,6 +80,8 @@ Mastery 不由單次正確決定；至少需要多次作答、正確證據與熟
 ## Hosting 決策紀錄
 
 - v0.2.0：以 GitHub Pages 公開靜態網站；`main` push 觸發 GitHub Actions 驗證與部署 `sites/ntnu-glis-computer-sprint/dist/`。
+- 正式網站：`https://lvnuoshia.github.io/ntnu-study-lab/`；公開 Repository：`https://github.com/Lvnuoshia/ntnu-study-lab`。
+- 公開 Repository 使用乾淨發布歷史，不公開本機完整 Git metadata、官方 PDF／JPG 或 `.openai` hosting identity；本機 `cac61d4` baseline 與 `baseline-v0.1.0` tag 保持不動。
 - 本地開發：維持 `127.0.0.1:4173`，保留既有本機 localStorage。
 - 遠端與本地是不同 origin，不會自動共享 localStorage；使用 JSON 匯出／匯入搬移紀錄。
 - 同步版本：靜態前端 + authenticated API + private database，與純 hosting 分開決策。

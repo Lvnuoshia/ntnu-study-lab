@@ -557,6 +557,29 @@ def validate_static_assets() -> None:
     _require("app.js" in local_names, "index.html must reference app.js")
 
 
+def validate_mobile_touch_targets() -> None:
+    """Guard the compact controls that previously fell below 44 CSS pixels."""
+
+    source = (DIST / "styles.css").read_text(encoding="utf-8")
+    requirements = {
+        ".brand": ("min-height: 44px",),
+        ".compact": ("min-height: 44px",),
+        ".notice button": ("min-width: 44px", "min-height: 44px"),
+        ".text-button": ("min-width: 44px", "min-height: 44px"),
+        ".toggle-row": ("min-height: 44px",),
+        "footer a": ("min-height: 44px",),
+    }
+    for selector, declarations in requirements.items():
+        match = re.search(rf"{re.escape(selector)}\s*\{{([^}}]+)\}}", source)
+        _require(match is not None, f"missing touch-target CSS rule: {selector}")
+        block = re.sub(r"\s+", " ", match.group(1))
+        for declaration in declarations:
+            _require(
+                declaration in block,
+                f"{selector} must include {declaration} for mobile touch access",
+            )
+
+
 def check_javascript_syntax() -> None:
     node = shutil.which("node")
     _require(node is not None, "Node.js is required for JavaScript syntax checks")
@@ -581,6 +604,7 @@ def main() -> int:
         ("optional standardized bank", validate_optional_standardized_bank),
         ("optional validation report", validate_optional_report),
         ("static assets and HTML references", validate_static_assets),
+        ("mobile touch targets", validate_mobile_touch_targets),
         ("JavaScript syntax", check_javascript_syntax),
     )
     try:

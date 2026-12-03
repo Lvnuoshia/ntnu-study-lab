@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+- 正式發布至 GitHub Pages，並完成公開內容安全掃描與正式站桌面／iPhone smoke test。
+- 為次要按鈕、篩選開關、品牌連結與頁尾連結補齊至少 44px 觸控範圍及自動化 guard。
 - 108–111 學年度 OCR 與人工校對。
 - PWA 離線、Notebook 匯出與跨裝置同步。
 

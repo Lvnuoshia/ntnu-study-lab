@@ -82,7 +82,7 @@ a { color: inherit; }
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(18px);
 }
-.brand { display: inline-flex; gap: 0.75rem; align-items: center; width: max-content; text-decoration: none; }
+.brand { display: inline-flex; gap: 0.75rem; align-items: center; width: max-content; min-height: 44px; text-decoration: none; }
 .brand-mark {
   display: grid;
   place-items: center;
@@ -159,7 +159,7 @@ main { width: min(1480px, 100%); margin: auto; }
 .primary-button:hover { background: color-mix(in srgb, var(--orange) 86%, white); transform: translateY(-1px); }
 .secondary-button, .load-more { border: 1px solid var(--line); background: var(--panel); color: var(--text); }
 .secondary-button:hover, .load-more:hover { border-color: var(--cyan); transform: translateY(-1px); }
-.compact { min-height: 38px; padding: 0.48rem 0.8rem; font-size: 0.84rem; }
+.compact { min-height: 44px; padding: 0.48rem 0.8rem; font-size: 0.84rem; }
 .hero-panel {
   position: relative;
   overflow: hidden;
@@ -203,14 +203,14 @@ main { width: min(1480px, 100%); margin: auto; }
 }
 .notice p { margin: 0; color: var(--muted); font-size: 0.88rem; }
 .notice-badge { padding: 0.15rem 0.5rem; border-radius: 6px; background: var(--orange); color: #1b0c05; font-size: 0.72rem; font-weight: 800; }
-.notice button { border: 0; background: none; color: var(--muted); font-size: 1.3rem; }
+.notice button { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--muted); font-size: 1.3rem; }
 
 .workspace { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 2.5rem; padding: 3rem 5vw 7rem; }
 .filters { position: sticky; top: 96px; align-self: start; padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 .filter-heading, .question-toolbar, .card-heading, .question-meta, .solution-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .filter-heading h2, .question-toolbar h2 { margin: 0; font-size: 1.12rem; }
 .filter-heading .section-label, .question-toolbar .section-label { margin-bottom: 0.3rem; }
-.text-button { border: 0; background: transparent; color: var(--cyan); font-size: 0.82rem; }
+.text-button { min-width: 44px; min-height: 44px; border: 0; background: transparent; color: var(--cyan); font-size: 0.82rem; }
 .field { display: grid; gap: 0.35rem; margin-top: 1rem; }
 .field span { color: var(--muted); font-size: 0.8rem; font-weight: 650; }
 .field input, .field select {
@@ -223,7 +223,7 @@ main { width: min(1480px, 100%); margin: auto; }
   color: var(--text);
 }
 .field select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 16px) 19px, calc(100% - 11px) 19px; background-size: 5px 5px; background-repeat: no-repeat; }
-.toggle-row { display: flex; gap: 0.7rem; align-items: center; margin-top: 1rem; color: var(--muted); font-size: 0.86rem; cursor: pointer; }
+.toggle-row { display: flex; gap: 0.7rem; align-items: center; min-height: 44px; margin-top: 1rem; color: var(--muted); font-size: 0.86rem; cursor: pointer; }
 .toggle-row input { position: absolute; opacity: 0; pointer-events: none; }
 .toggle { position: relative; width: 38px; height: 22px; border: 1px solid var(--line); border-radius: 99px; background: var(--bg-soft); }
 .toggle::after { position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: var(--muted); content: ""; transition: 150ms; }
@@ -320,7 +320,7 @@ main { width: min(1480px, 100%); margin: auto; }
 
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 2rem 5vw; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.8rem; }
 footer p { margin: 0; }
-footer a { color: var(--cyan); }
+footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--cyan); }
 
 @media (max-width: 900px) {
   .topbar { grid-template-columns: 1fr auto; background: var(--bg); backdrop-filter: none; }

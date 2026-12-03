@@ -18,6 +18,9 @@ class StaticSiteTests(unittest.TestCase):
     def test_javascript_syntax(self) -> None:
         check_project.check_javascript_syntax()
 
+    def test_mobile_touch_targets(self) -> None:
+        check_project.validate_mobile_touch_targets()
+
 
 if __name__ == "__main__":
     unittest.main()
