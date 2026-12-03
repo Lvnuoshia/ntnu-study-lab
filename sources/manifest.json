@@ -1,0 +1,245 @@
+{
+  "source_index": "https://www.lib.ntnu.edu.tw/collections/collection_02.jsp?id=98E21745-E968-F1FF-48A6-62A23433A4FD",
+  "official_notice": "所有考古題均不提供解答",
+  "exams": [
+    {
+      "year": 115,
+      "year_label": "115學年度",
+      "subject": "計算機概論",
+      "filename": "115碩_圖書資訊學研究所_計算機概論.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=110D33C0-7436-596C-92E7-6BE02F9E9CC0&handle=B92EFC3D-9A26-BCCE-D885-2610FF630C2D",
+      "local_path": "sources/pdfs/115_ntnu_glis_computer_intro.pdf",
+      "sha256": "c606687db55533cd3a3dfc0c48ff224ca206608004d0455380b5cce2c517b696"
+    },
+    {
+      "year": 114,
+      "year_label": "114學年度",
+      "subject": "計算機概論",
+      "filename": "114碩_圖書資訊學研究所_計算機概論.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=7C01B2D8-7FAC-8886-E955-C9B45C1AD83D&handle=2F998994-FB05-19AE-87AA-813420BC4574",
+      "local_path": "sources/pdfs/114_ntnu_glis_computer_intro.pdf",
+      "sha256": "cafdb67d575d89577540128e112540a9a476b5d7dbc95e7e38cf56052903f398"
+    },
+    {
+      "year": 113,
+      "year_label": "113學年度",
+      "subject": "計算機概論",
+      "filename": "113碩_圖書資訊學研究所_計算機概論.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=D9E551CF-B6DE-AB06-ABAF-BC1BD10C39C5&handle=9DE462F0-B9CB-1B4D-C450-0EA73DA5CF1A",
+      "local_path": "sources/pdfs/113_ntnu_glis_computer_intro.pdf",
+      "sha256": "1b1e6f5df51208fb3d51f6c3fed1fb1f9e4f3938a9f006481bacca3218ca8ada"
+    },
+    {
+      "year": 112,
+      "year_label": "112學年度",
+      "subject": "計算機概論",
+      "filename": "112碩_圖資所_計算機概論.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=97EA7997-50A4-E284-6505-735DF06032A6&handle=DD3ACBDF-D574-4939-F746-5A9B12433FDA",
+      "local_path": "sources/pdfs/112_ntnu_glis_computer_intro.pdf",
+      "sha256": "31134f9618c37cd715a7fb97b39dc7849816fff713d1c43d7f020f81a9f975ea"
+    },
+    {
+      "year": 111,
+      "year_label": "111學年度",
+      "subject": "電子計算機概論",
+      "filename": "111碩_圖資所_電子計算機概論.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=A60DC61E-BAF5-1214-72D6-AB67E20A4200&handle=BF42AFB8-D6D9-1268-CEAB-F58A51283BD6",
+      "local_path": "sources/pdfs/111_ntnu_glis_computer_intro.pdf",
+      "sha256": "76aef641c49cc48030d30f3ba1af7b60ee783a9d188385fd2c512155070274a4"
+    },
+    {
+      "year": 110,
+      "year_label": "110學年度",
+      "subject": "電子計算機概論",
+      "filename": "110碩_圖資所_電子計算機概論1.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=9876C460-A359-7C09-1C91-271D7A7E60C6&handle=0F47234A-4E13-F2D7-0E2D-E2C84E7F8931",
+      "local_path": "sources/pdfs/110_ntnu_glis_computer_intro.pdf",
+      "sha256": "0fe5403c22187e4c2117d0ef9efee70225dedcec36073990e537a3d4ed1d32ff"
+    },
+    {
+      "year": 109,
+      "year_label": "109學年度",
+      "subject": "電子計算機概論",
+      "filename": "109碩_圖資所_電子計算機概論1.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=C694DFA8-5DF7-97BD-C669-75D3CDD914D8&handle=01A96486-52AA-A0D3-C2E8-2B9F45166300",
+      "local_path": "sources/pdfs/109_ntnu_glis_computer_intro.pdf",
+      "sha256": "871d8e38e92f5c8a55355062e1a75224e223c265e399de9d410d132b813039e7"
+    },
+    {
+      "year": 108,
+      "year_label": "108學年度",
+      "subject": "電子計算機概論",
+      "filename": "108碩_圖資所_電子計算機概論2.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=D0471C44-C3C1-7232-E97E-4ECCA7062FD6&handle=EC770FFF-9389-8BAE-5A74-C7C3041D9200",
+      "local_path": "sources/pdfs/108_ntnu_glis_computer_intro.pdf",
+      "sha256": "a6ae126c6d4f122c8ca265fe84b7efae4969cf53e5e07ee468dae1222b2496c8"
+    },
+    {
+      "year": 107,
+      "year_label": "107學年度",
+      "subject": "電子計算機概論",
+      "filename": "107碩_圖資所_電子計算機概論.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=51FEEFFC-3496-4334-29F1-069EB9825B38&handle=E691407A-09C6-2A82-5C4B-A9B09A751136",
+      "local_path": "sources/pdfs/107_ntnu_glis_computer_intro.pdf",
+      "sha256": "17f71523be98436cd0e5442644e7100a130411d4d44a34c5014eb13b918bb43c"
+    },
+    {
+      "year": 106,
+      "year_label": "106學年度",
+      "subject": "電子計算機概論",
+      "filename": "106碩_圖資所_電子計算機概論2.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=1B68961B-970A-1BF9-8F80-11D005B80D0E&handle=20378831-E183-1E27-FA6E-68430A8BD103",
+      "local_path": "sources/pdfs/106_ntnu_glis_computer_intro.pdf",
+      "sha256": "1975ff7e286933de76989c4afd8387a3577688cba0750fbf8dcc11dff1f91cf2"
+    },
+    {
+      "year": 105,
+      "year_label": "105學年度",
+      "subject": "電子計算機概論",
+      "filename": "105碩_圖資所_電子計算機概論7.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=2A4F483E-D869-1611-31EA-DB7C799B3105&handle=77FB85C1-681F-D5CD-9438-D4DE11F277C5",
+      "local_path": "sources/pdfs/105_ntnu_glis_computer_intro.pdf",
+      "sha256": "8014c1c191dbef45952bcfd8916b580d843de54942a6e28b355d5718afddea9d"
+    },
+    {
+      "year": 104,
+      "year_label": "104學年度",
+      "subject": "電子計算機概論",
+      "filename": "104碩_圖資所_電子計算機概論5.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=EFF5CDC1-D0AB-5A52-A6FF-8A4CAA7E500E&handle=0CEF1FE4-64B7-51E5-3E27-78C39F11E6B9",
+      "local_path": "sources/pdfs/104_ntnu_glis_computer_intro.pdf",
+      "sha256": "e1b97a8c6377a23e2e86527183652a26d9534a8498abd8ba0d783b43a2b477c9"
+    },
+    {
+      "year": 103,
+      "year_label": "103學年度",
+      "subject": "電子計算機概論",
+      "filename": "103碩-圖資所-電子計算機概論5.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=7CA7DA51-A630-13BB-836A-CE625389ECA2&handle=431966CE-E869-6439-6494-54762B983ACF",
+      "local_path": "sources/pdfs/103_ntnu_glis_computer_intro.pdf",
+      "sha256": "535bc4c67f142449ab978f3ca0727d35591da8b525aac056ee9ab6c9689f128c"
+    },
+    {
+      "year": 102,
+      "year_label": "102學年度",
+      "subject": "電子計算機概論",
+      "filename": "03電子計算機概論.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=06CF353E-CD1B-3C66-9AA9-5093AF27C81E&handle=7BBD0C18-6B1A-A3ED-BE36-4CF91D80F66E",
+      "local_path": "sources/pdfs/102_ntnu_glis_computer_intro.pdf",
+      "sha256": "42b1132d4d1eb74b7e1655a30e26f236b0c4ce95229e9cc4236cab4138f8f842"
+    },
+    {
+      "year": 101,
+      "year_label": "101學年度",
+      "subject": "電子計算機概論",
+      "filename": "101g-is-03.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=4036A822-F48C-9FE8-666A-4CCE694CF500&handle=5056892A-EE5E-DC33-F49E-295581F310E5",
+      "local_path": "sources/pdfs/101_ntnu_glis_computer_intro.pdf",
+      "sha256": "dc19e07575121298690fa1d37dcc604778c89e0c35b15ef45303ddef3a3479bb"
+    },
+    {
+      "year": 100,
+      "year_label": "100學年度",
+      "subject": "電子計算機概論",
+      "filename": "100g-is-001.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=7D60D758-A003-487B-DAFD-B110EED8F0FA&handle=B32ECB2F-256C-C46E-A02D-68556867E69C",
+      "local_path": "sources/pdfs/100_ntnu_glis_computer_intro.pdf",
+      "sha256": "63175a409363551273508934f85995c35a4bc16b245131e4348cbc8d742f3589"
+    },
+    {
+      "year": 99,
+      "year_label": "九十九學年度",
+      "subject": "電子計算機概論",
+      "filename": "99g-is-002.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=94F46182-0133-5CA2-AE2F-DFCFEAE9F37D&handle=10832CBE-0E7C-B203-A26E-3D9FEF2C55C5",
+      "local_path": "sources/pdfs/99_ntnu_glis_computer_intro.pdf",
+      "sha256": "f2a9e5fe7a60856509acc7e72c1eae4ec1abf101c6dc0b8d730107b7910bb493"
+    },
+    {
+      "year": 98,
+      "year_label": "九十八學年度",
+      "subject": "電子計算機概論",
+      "filename": "983044.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=9479CD12-1D39-F270-7FD8-CADBBCA57530&handle=FE785C4F-98DC-F6AA-19F2-9CFB5FC6BC49",
+      "local_path": "sources/pdfs/98_ntnu_glis_computer_intro.pdf",
+      "sha256": "d7422efda88c3c2a4bb08ab5b97b6a4aa3fd4dbce6735ee35f444e76bcc35191"
+    },
+    {
+      "year": 97,
+      "year_label": "九十七學年度",
+      "subject": "電子計算機概論",
+      "filename": "41-2.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=76B1A1A2-EFF3-0919-747A-D55CE12B19C2&handle=F40911CA-3FB3-47F4-F5A8-58B788F91B62",
+      "local_path": "sources/pdfs/97_ntnu_glis_computer_intro.pdf",
+      "sha256": "f29c882d7c6162ebd58392efbfb1ed7cc3dad6b17caae4bd07fc8908bc3ab121"
+    },
+    {
+      "year": 96,
+      "year_label": "九十六學年度",
+      "subject": "§ 電子計算機概論",
+      "filename": "96-240.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=5D99B8BD-FCC8-F0F2-74F6-3F41A986ECE7&handle=8BCB5ACE-70D3-E5C3-D345-FA1DC8B47210",
+      "local_path": "sources/pdfs/96_ntnu_glis_computer_intro.pdf",
+      "sha256": "5745b4f79aad29ff14bd36ca613496fbbb8c48465318f9b00ccb152e25418fdb"
+    },
+    {
+      "year": 95,
+      "year_label": "九十五學年度",
+      "subject": "§ 電子計算機概論",
+      "filename": "95-240.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=CD2D77F4-9EDE-8892-5B7B-987CD16A08EB&handle=48FD5EAD-1345-0806-F37D-7DDC3871559F",
+      "local_path": "sources/pdfs/95_ntnu_glis_computer_intro.pdf",
+      "sha256": "6f5720da8f8ec7ed098043053bd9aa91e2857c3c9169b36342345575c19df250"
+    },
+    {
+      "year": 94,
+      "year_label": "九十四學年度",
+      "subject": "§電子計算機概論",
+      "filename": "94-238.pdf",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=41FDFBC4-9E38-FF05-514F-A5EA57B8D77E&handle=009741EE-CDB2-901C-E5E7-5BB7FD3496BD",
+      "local_path": "sources/pdfs/94_ntnu_glis_computer_intro.pdf",
+      "sha256": "31d32fadeb652fa01debf1a6a398ca446ace55abc8decde2475250ded6b35c2e"
+    },
+    {
+      "year": 93,
+      "year_label": "九十三學年度",
+      "subject": "§電子計算機概論",
+      "filename": "93-210.jpg",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=E2FA6130-3977-31E9-60E7-86C73C6B64DF&handle=5C27A3E5-BDEC-453E-0D3D-EC211639E642",
+      "local_path": "sources/pdfs/93_ntnu_glis_computer_intro.jpg",
+      "sha256": "d6c55a31040f9603b6a8c2b9c0b89ba5067509e24fac9c3d30fd77f5271bccb8"
+    },
+    {
+      "year": 92,
+      "year_label": "九十二學年度",
+      "subject": "§電子計算機概論",
+      "filename": "92-210.jpg",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=03DCE31D-9BDC-F651-F19E-99A432665078&handle=763AB2BC-41E5-B719-E2C6-A9C156798C7E",
+      "local_path": "sources/pdfs/92_ntnu_glis_computer_intro.jpg",
+      "sha256": "5f8aafae89f2ad65ef0dad51c8aef3df5802456e9fdea551ece5ea7481141950"
+    },
+    {
+      "year": 91,
+      "year_label": "九十一學年度",
+      "subject": "§電子計算機概論",
+      "filename": "91-28.jpg",
+      "source_url": "https://www.lib.ntnu.edu.tw/sec_file.jsp?obj=E626E02F-85DC-020D-9EF8-40C98B868044&handle=D036A73D-8A00-D288-773E-9009795FDD93",
+      "local_path": "sources/pdfs/91_ntnu_glis_computer_intro.jpg",
+      "sha256": "58f16e25c4312125bc7e4f9a262e6b7383a428f57a764c0f6ef866c4a6d66dc5"
+    }
+  ],
+  "missing_or_unlisted": [
+    {
+      "year": 90,
+      "reason": "no GLIS listing"
+    },
+    {
+      "year": 89,
+      "reason": "no GLIS listing"
+    },
+    {
+      "year": 88,
+      "reason": "no GLIS listing"
+    }
+  ]
+}

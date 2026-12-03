@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "1.0.0",
+  "normalizationPolicy": "Legacy topic aliases must be explicitly mapped; unmapped values fail the build.",
+  "prerequisitePolicy": "Prerequisites are conservative estimates from subject mapping, not learner evidence.",
+  "subjects": [
+    {
+      "id": "computing-foundations",
+      "label": "計算機基礎",
+      "aliases": [
+        "計算機概論",
+        "計算機基礎",
+        "數系",
+        "數字系統",
+        "資料表示",
+        "資料格式",
+        "字元編碼",
+        "數位邏輯",
+        "儲存裝置",
+        "多媒體",
+        "多媒體與數位化",
+        "資料壓縮",
+        "綜合名詞"
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "computer-architecture",
+      "label": "計算機組織",
+      "aliases": [
+        "計算機組織"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    },
+    {
+      "id": "operating-systems",
+      "label": "作業系統",
+      "aliases": [
+        "作業系統",
+        "作業系統排程"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    },
+    {
+      "id": "networks",
+      "label": "電腦網路",
+      "aliases": [
+        "網路",
+        "電腦網路",
+        "網路架構",
+        "網路拓樸",
+        "網路應用協定",
+        "無線網路",
+        "資料通訊"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    },
+    {
+      "id": "programming",
+      "label": "程式設計",
+      "aliases": [
+        "程式設計",
+        "Python",
+        "程式語言",
+        "程式追蹤",
+        "遞迴",
+        "程式邏輯與遞迴",
+        "JSON",
+        "Web"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    },
+    {
+      "id": "data-structures-algorithms",
+      "label": "資料結構與演算法",
+      "aliases": [
+        "資料結構",
+        "演算法",
+        "排序",
+        "排序演算法",
+        "演算法複雜度",
+        "資料結構與程式",
+        "資料結構與雜湊",
+        "離散數學"
+      ],
+      "prerequisites": [
+        "程式設計基礎"
+      ]
+    },
+    {
+      "id": "databases",
+      "label": "資料庫",
+      "aliases": [
+        "資料庫",
+        "SQL",
+        "ER 模型與關聯式設計",
+        "資料庫建模",
+        "資料庫正規化",
+        "資料庫設計",
+        "資料庫與資訊檢索"
+      ],
+      "prerequisites": [
+        "資料表示與基本邏輯"
+      ]
+    },
+    {
+      "id": "ai-data-science",
+      "label": "人工智慧與資料科學",
+      "aliases": [
+        "機器學習",
+        "資料探勘",
+        "大數據",
+        "推薦系統",
+        "生成式AI",
+        "AI倫理",
+        "AI教育",
+        "數位學習"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    },
+    {
+      "id": "information-retrieval-library",
+      "label": "資訊檢索與圖書資訊科技",
+      "aliases": [
+        "資訊檢索",
+        "圖書資訊科技",
+        "數位圖書館",
+        "數位圖書館與生成式AI",
+        "生成式AI與圖書館",
+        "資訊檢索與生成式AI",
+        "資訊素養"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    },
+    {
+      "id": "information-systems-software",
+      "label": "資訊系統與軟體工程",
+      "aliases": [
+        "資訊系統",
+        "系統分析",
+        "系統設計",
+        "系統分析與設計",
+        "專案管理",
+        "軟體工程",
+        "軟體授權",
+        "軟體概論",
+        "開放資料",
+        "資訊與知識管理"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    },
+    {
+      "id": "information-security",
+      "label": "資訊安全",
+      "aliases": [
+        "資訊安全"
+      ],
+      "prerequisites": [
+        "計算機基礎"
+      ]
+    }
+  ]
+}

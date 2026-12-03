@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07131d" />
+    <meta
+      name="description"
+      content="臺師大圖資所 115–91 學年度計算機概論考古題互動練習、參考詳解、錯題本與衝刺統計。"
+    />
+    <title>臺師大圖資所｜計算機概論衝刺室</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="回到首頁">
+        <span class="brand-mark" aria-hidden="true">CS</span>
+        <span>
+          <b>計概衝刺室</b>
+          <small>NTNU GLIS · 115–91</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="主要導覽">
+        <button class="nav-tab is-active" data-view="practice">題庫練習</button>
+        <button class="nav-tab" data-view="dashboard">考點雷達</button>
+        <button class="nav-tab" data-view="sources">原始試題</button>
+      </nav>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="切換亮暗色模式" title="切換亮暗色模式">☼</button>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">考前最後一哩 · 不繞路，只練會考的</p>
+          <h1>把 25 年考古題，<br /><span>練成你的得分反射。</span></h1>
+          <p class="hero-lead">
+            選年份、挑考點、先寫再看詳解。選擇題立即批改，申論題用得分關鍵字自評；進度與錯題只存在你的瀏覽器。
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button" id="daily-sprint" type="button">開始今日 10 題</button>
+            <button class="secondary-button" id="resume-button" type="button">接續上次進度</button>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="題庫摘要">
+          <div class="panel-kicker">題庫戰情</div>
+          <div class="big-stat"><strong id="hero-question-count">—</strong><span>題完整解析</span></div>
+          <div class="mini-stats">
+            <div><b id="hero-year-count">—</b><span>已解析年度</span></div>
+            <div><b id="hero-topic-count">—</b><span>核心考點</span></div>
+            <div><b id="hero-progress">0%</b><span>目前進度</span></div>
+          </div>
+          <div class="scanline" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="notice" aria-label="資料說明">
+        <span class="notice-badge">必讀</span>
+        <p>
+          題目來源為臺師大圖書館官方考古題；校方明載不提供解答。本站詳解為考試準備用參考解答，非官方標準答案。<span id="coverage-note"></span>
+        </p>
+        <button id="notice-close" type="button" aria-label="關閉提醒">×</button>
+      </section>
+
+      <section class="mode-launcher" aria-labelledby="mode-heading">
+        <div class="mode-heading">
+          <div>
+            <p class="section-label">PRACTICE MODE</p>
+            <h2 id="mode-heading">今天要怎麼練？</h2>
+          </div>
+          <p>模式只改變出題範圍，不會刪除或覆蓋既有紀錄。</p>
+        </div>
+        <div class="mode-grid" role="group" aria-label="選擇刷題模式">
+          <button class="mode-card is-active" type="button" data-mode="year" aria-pressed="true">
+            <span class="mode-icon" aria-hidden="true">年</span><b>歷年考古題</b><small>依年度完整練習</small><em data-mode-count="year">—</em>
+          </button>
+          <button class="mode-card" type="button" data-mode="subject" aria-pressed="false">
+            <span class="mode-icon" aria-hidden="true">科</span><b>依學科分類</b><small>集中單一考點</small><em data-mode-count="subject">—</em>
+          </button>
+          <button class="mode-card" type="button" data-mode="random" aria-pressed="false">
+            <span class="mode-icon" aria-hidden="true">隨</span><b>隨機刷題</b><small>快速抽一題</small><em data-mode-count="random">1 題</em>
+          </button>
+          <button class="mode-card" type="button" data-mode="wrong" aria-pressed="false">
+            <span class="mode-icon" aria-hidden="true">錯</span><b>錯題重練</b><small>練到穩定才移出</small><em data-mode-count="wrong">—</em>
+          </button>
+          <button class="mode-card" type="button" data-mode="frequent" aria-pressed="false">
+            <span class="mode-icon" aria-hidden="true">頻</span><b>高頻考點</b><small>優先練常考主題</small><em data-mode-count="frequent">—</em>
+          </button>
+          <button class="mode-card" type="button" data-mode="weak" aria-pressed="false">
+            <span class="mode-icon" aria-hidden="true">弱</span><b>弱點強化</b><small>依紀錄動態排序</small><em data-mode-count="weak">—</em>
+          </button>
+          <button class="mode-card" type="button" data-mode="timed" aria-pressed="false">
+            <span class="mode-icon" aria-hidden="true">限</span><b>限時模擬考</b><small>10 題 · 20 分鐘</small><em data-mode-count="timed">開始</em>
+          </button>
+          <button class="mode-card" type="button" data-mode="daily" aria-pressed="false">
+            <span class="mode-icon" aria-hidden="true">日</span><b>每日學習任務</b><small>今天固定 10 題</small><em data-mode-count="daily">—</em>
+          </button>
+        </div>
+      </section>
+
+      <section class="workspace" data-panel="practice">
+        <aside class="filters" aria-label="題庫篩選">
+          <div class="filter-heading">
+            <div>
+              <p class="section-label">FILTER</p>
+              <h2>縮小練習範圍</h2>
+            </div>
+            <button class="text-button" id="reset-filters" type="button">重設</button>
+          </div>
+
+          <label class="field">
+            <span>搜尋題目</span>
+            <input id="search-input" type="search" placeholder="例如：資料庫、TCP、二進位" autocomplete="off" />
+          </label>
+
+          <label class="field">
+            <span>學年度</span>
+            <select id="year-filter"><option value="all">全部年度</option></select>
+          </label>
+
+          <label class="field">
+            <span>考點</span>
+            <select id="topic-filter"><option value="all">全部考點</option></select>
+          </label>
+
+          <label class="field">
+            <span>題型</span>
+            <select id="type-filter">
+              <option value="all">全部題型</option>
+              <option value="objective">選擇／是非</option>
+              <option value="written">簡答／申論／計算</option>
+            </select>
+          </label>
+
+          <label class="toggle-row">
+            <input id="unanswered-only" type="checkbox" />
+            <span class="toggle" aria-hidden="true"></span>
+            <span>只看未完成</span>
+          </label>
+
+          <label class="toggle-row">
+            <input id="bookmarked-only" type="checkbox" />
+            <span class="toggle" aria-hidden="true"></span>
+            <span>只看收藏題</span>
+          </label>
+
+          <div class="data-tools">
+            <span>本機學習紀錄</span>
+            <div>
+              <button class="secondary-button compact" id="export-progress" type="button">匯出</button>
+              <button class="secondary-button compact" id="import-progress" type="button">匯入</button>
+              <input id="import-progress-file" type="file" accept="application/json,.json" hidden />
+            </div>
+            <small>匯入前會自動下載目前紀錄備份。</small>
+          </div>
+
+          <div class="filter-summary">
+            <span>符合條件</span>
+            <strong id="filtered-count">— 題</strong>
+          </div>
+        </aside>
+
+        <section class="question-area" aria-live="polite">
+          <div class="question-toolbar">
+            <div>
+              <p class="section-label">PRACTICE</p>
+              <h2 id="practice-title">歷屆題庫</h2>
+              <p class="mode-description" id="mode-description">選擇學年度，從同一份考卷一路練完。</p>
+            </div>
+            <div class="toolbar-actions">
+              <button class="secondary-button compact" id="random-question" type="button">隨機一題</button>
+              <button class="secondary-button compact" id="clear-progress" type="button">清除進度</button>
+            </div>
+          </div>
+          <div id="question-list" class="question-list"></div>
+          <div id="empty-state" class="empty-state" hidden>
+            <span aria-hidden="true">⌁</span>
+            <h3>這組篩選沒有題目</h3>
+            <p>換個年份或考點，或關閉「只看未完成」。</p>
+          </div>
+          <button class="load-more" id="load-more" type="button" hidden>再載入 10 題</button>
+        </section>
+      </section>
+
+      <section class="dashboard" data-panel="dashboard" hidden>
+        <div class="section-intro">
+          <p class="section-label">RADAR</p>
+          <h2>先讀高頻，再補弱點</h2>
+          <p>長條代表歷屆出題頻率；橘色為你尚未完成的題數。考前時間有限，就從最長的那條開始。</p>
+        </div>
+        <div class="dashboard-grid">
+          <article class="dashboard-card wide">
+            <div class="card-heading"><h3>歷屆考點頻率</h3><span>依題數排序</span></div>
+            <div id="topic-radar" class="topic-radar"></div>
+          </article>
+          <article class="dashboard-card">
+            <div class="card-heading"><h3>我的進度</h3><span>本機紀錄</span></div>
+            <div class="progress-ring" id="progress-ring" style="--progress: 0">
+              <span><b id="dashboard-progress">0%</b><small>題庫接觸率</small></span>
+            </div>
+            <dl class="progress-list">
+              <div><dt>已作答</dt><dd id="answered-count">0</dd></div>
+              <div><dt>待複習</dt><dd id="wrong-count">0</dd></div>
+              <div><dt>已收藏</dt><dd id="bookmarked-count">0</dd></div>
+            </dl>
+          </article>
+          <article class="dashboard-card">
+            <div class="card-heading"><h3>考前建議</h3><span>依目前紀錄</span></div>
+            <div id="coach-advice" class="coach-advice"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="sources-panel" data-panel="sources" hidden>
+        <div class="section-intro">
+          <p class="section-label">OFFICIAL ARCHIVE</p>
+          <h2>25 份官方原始試題</h2>
+          <p>115–94 學年度為 PDF，93–91 學年度為 JPG。按鈕會開啟臺師大圖書館官方下載端點。</p>
+        </div>
+        <div id="source-grid" class="source-grid"></div>
+      </section>
+    </main>
+
+    <dialog id="sprint-dialog" class="sprint-dialog">
+      <form method="dialog" class="dialog-head">
+        <div><p class="section-label">10-QUESTION SPRINT</p><h2>限時衝刺</h2></div>
+        <button type="submit" class="icon-button" aria-label="關閉">×</button>
+      </form>
+      <div class="sprint-status">
+        <span id="sprint-counter">1 / 10</span>
+        <strong id="sprint-timer">20:00</strong>
+      </div>
+      <div id="sprint-content"></div>
+      <div class="dialog-actions">
+        <button id="sprint-prev" class="secondary-button" type="button">上一題</button>
+        <button id="sprint-next" class="primary-button" type="button">下一題</button>
+      </div>
+    </dialog>
+
+    <template id="question-template">
+      <article class="question-card">
+        <div class="question-meta">
+          <div class="meta-tags"></div>
+          <button class="bookmark-button" type="button" aria-label="收藏題目" title="收藏題目">☆</button>
+        </div>
+        <h3 class="question-number"></h3>
+        <div class="question-prompt"></div>
+        <div class="answer-input"></div>
+        <div class="question-actions">
+          <button class="primary-button check-answer" type="button">核對答案</button>
+          <span class="answer-hint">先作答，再看詳解</span>
+        </div>
+        <div class="solution" hidden>
+          <div class="solution-heading">
+            <div>
+              <span>參考解答</span>
+              <small class="solution-provenance">非官方參考答案</small>
+            </div>
+            <b class="result-badge"></b>
+          </div>
+          <div class="model-answer"></div>
+          <div class="explanation"></div>
+          <div class="key-points"></div>
+          <div class="self-review" hidden>
+            <p>你的答案有寫到哪些得分點？</p>
+            <div class="self-review-items"></div>
+            <button class="secondary-button mark-reviewed" type="button">完成自評</button>
+          </div>
+          <div class="familiarity" hidden>
+            <p><b>這題現在有多熟？</b><span>請依「能否自己再做一次」判斷，不只看這次答對與否。</span></p>
+            <div class="familiarity-options" role="group" aria-label="熟悉程度自我評估">
+              <button type="button" data-familiarity="unknown">完全不懂</button>
+              <button type="button" data-familiarity="slight">略懂</button>
+              <button type="button" data-familiarity="familiar">熟悉</button>
+              <button type="button" data-familiarity="mastered">完全掌握</button>
+            </div>
+            <small class="review-plan">選擇後會安排下次複習；至少需多次答對才會判定掌握。</small>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <footer>
+      <p>為考生整理 · 題目著作權屬原權利人 · 進度資料不會上傳</p>
+      <a href="https://www.lib.ntnu.edu.tw/collections/collection_02.jsp" target="_blank" rel="noreferrer">臺師大圖書館考古題專區</a>
+    </footer>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

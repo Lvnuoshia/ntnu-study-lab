@@ -1,0 +1,10 @@
+{
+  "name": "ntnu-study-lab",
+  "version": "0.2.0",
+  "private": true,
+  "description": "臺師大圖資所計算機概論考古題學習系統",
+  "scripts": {
+    "check": "python3 scripts/check_project.py",
+    "test": "python3 -m unittest discover -s tests -p 'test_*.py' -v && python3 scripts/check_project.py"
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ntnu-study-lab.invalid/schemas/question-bank.schema.json",
+  "title": "NTNU Study Lab canonical question bank",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "metadata",
+    "coverage",
+    "subjects",
+    "sources",
+    "questions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "title",
+        "officialAnswerNotice",
+        "sourceIndexUrl",
+        "answerPolicy",
+        "pagePolicy",
+        "difficultyHeuristic",
+        "subjectTaxonomyVersion",
+        "prerequisitePolicy"
+      ]
+    },
+    "coverage": {
+      "$ref": "#/$defs/coverage"
+    },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/subjectDefinition"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/sourceDefinition"
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    }
+  },
+  "$defs": {
+    "coverage": {
+      "type": "object",
+      "required": [
+        "sourceYears",
+        "answerYears",
+        "missingAnswerYears",
+        "recentTenYears"
+      ],
+      "properties": {
+        "sourceYears": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "uniqueItems": true
+        },
+        "answerYears": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "uniqueItems": true
+        },
+        "missingAnswerYears": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "uniqueItems": true
+        },
+        "recentTenYears": {
+          "type": "object"
+        }
+      }
+    },
+    "subjectDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "aliases",
+        "prerequisites"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "sourceDefinition": {
+      "type": "object",
+      "required": [
+        "year",
+        "subject",
+        "format",
+        "originalFilename",
+        "localPath",
+        "officialUrl",
+        "sha256",
+        "sha256Status",
+        "pageCount"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer"
+        },
+        "originalFilename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "localPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "officialUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sha256Status": {
+          "const": "verified"
+        },
+        "pageCount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "examYear",
+        "originalNumber",
+        "originalType",
+        "originalQuestion",
+        "options",
+        "correctOptionKeys",
+        "referenceAnswer",
+        "answerProvenance",
+        "answerSource",
+        "answerOfficial",
+        "answerConfidence",
+        "verificationStatus",
+        "detailedExplanation",
+        "explanationStatus",
+        "incorrectOptionReasons",
+        "coreConcepts",
+        "subject",
+        "difficulty",
+        "prerequisites",
+        "prerequisiteDerivation",
+        "source",
+        "points",
+        "gradable",
+        "issues",
+        "derived",
+        "fingerprint"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]+-.+$"
+        },
+        "examYear": {
+          "type": "integer"
+        },
+        "originalNumber": {
+          "type": "string",
+          "minLength": 1
+        },
+        "originalType": {
+          "enum": [
+            "single",
+            "multiple",
+            "true_false",
+            "short",
+            "essay",
+            "calculation"
+          ]
+        },
+        "originalQuestion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "correctOptionKeys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "referenceAnswer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "answerProvenance": {
+          "$ref": "#/$defs/answerProvenance"
+        },
+        "answerSource": {
+          "const": "ai_inferred"
+        },
+        "answerOfficial": {
+          "const": false
+        },
+        "answerConfidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "verificationStatus": {
+          "enum": [
+            "pending_review",
+            "source_defect"
+          ]
+        },
+        "detailedExplanation": {
+          "type": "string"
+        },
+        "explanationStatus": {
+          "const": "legacy_ai_inferred_unverified"
+        },
+        "incorrectOptionReasons": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/incorrectReason"
+          }
+        },
+        "coreConcepts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "subject": {
+          "$ref": "#/$defs/questionSubject"
+        },
+        "difficulty": {
+          "$ref": "#/$defs/difficulty"
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisiteDerivation": {
+          "type": "object",
+          "required": [
+            "method",
+            "status",
+            "note"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/questionSource"
+        },
+        "points": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "gradable": {
+          "type": "boolean"
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "derived": {
+          "$ref": "#/$defs/derived"
+        },
+        "fingerprint": {
+          "$ref": "#/$defs/fingerprint"
+        }
+      }
+    },
+    "option": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "text"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "score",
+        "basis"
+      ],
+      "properties": {
+        "level": {
+          "const": "unrated"
+        },
+        "score": {
+          "type": "null"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "answerProvenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceType",
+        "isOfficial",
+        "officialAnswerAvailable",
+        "confidence",
+        "verificationStatus",
+        "verificationNotes"
+      ],
+      "properties": {
+        "sourceType": {
+          "const": "ai_inferred"
+        },
+        "isOfficial": {
+          "const": false
+        },
+        "officialAnswerAvailable": {
+          "const": false
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "verificationStatus": {
+          "enum": [
+            "pending_review",
+            "source_defect"
+          ]
+        },
+        "verificationNotes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "incorrectReason": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "optionKey",
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "optionKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "const": "pending_review"
+        },
+        "reason": {
+          "type": "null"
+        }
+      }
+    },
+    "questionSubject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "legacyTopic",
+        "normalizationStatus"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacyTopic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalizationStatus": {
+          "const": "mapped_by_controlled_alias"
+        }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "score",
+        "status",
+        "method",
+        "reasons"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "beginner",
+            "basic",
+            "intermediate",
+            "advanced",
+            "challenge"
+          ]
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "status": {
+          "const": "estimated"
+        },
+        "method": {
+          "const": "question_difficulty_heuristic_v1"
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "questionSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "originalPdfFilename",
+        "localPath",
+        "page",
+        "pageStatus",
+        "officialUrl",
+        "sourceIndexUrl",
+        "sha256",
+        "sha256Status"
+      ],
+      "properties": {
+        "originalPdfFilename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "localPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "pageStatus": {
+          "enum": [
+            "pending_review",
+            "verified_range",
+            "range_unverified"
+          ]
+        },
+        "officialUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sourceIndexUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sha256Status": {
+          "const": "verified"
+        }
+      }
+    },
+    "derived": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "isDerived",
+        "derivedFromQuestionId"
+      ],
+      "properties": {
+        "isDerived": {
+          "type": "boolean"
+        },
+        "derivedFromQuestionId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "fingerprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "sha256"
+      ],
+      "properties": {
+        "algorithm": {
+          "const": "nfkc_casefold_alnum_sha256_v1"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  }
+}

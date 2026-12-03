@@ -1,0 +1,713 @@
+[
+  {
+    "year": 99,
+    "title": "99 學年度臺師大圖書資訊學研究所電子計算機概論",
+    "sourcePath": "sources/pdfs/99_ntnu_glis_computer_intro.pdf",
+    "questions": [
+      {
+        "id": "99-1-1",
+        "number": "1(1)",
+        "type": "short",
+        "prompt": "______ 文字編碼規格保證提供了足夠的字元來涵蓋世界上所有的語言。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "Unicode（萬國碼／統一碼）。",
+        "explanation": "Unicode 為每個字元配置跨平台的碼位；UTF-8、UTF-16 是常見的編碼方式。不要把 Unicode 與 UTF-8 當成完全相同的概念。",
+        "keyPoints": ["Unicode", "碼位", "多語文"],
+        "topic": "字元編碼",
+        "points": null
+      },
+      {
+        "id": "99-1-2",
+        "number": "1(2)",
+        "type": "calculation",
+        "prompt": "-47 的 8-Bit 二補數表示法為何？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "11010001₂。計算：+47 = 00101111₂，逐位反相得 11010000₂，再加 1 得 11010001₂。",
+        "explanation": "8 位元二補數範圍為 -128 至 127；驗算時可將 11010001 反相加 1，得到 00101111（47）。",
+        "keyPoints": ["00101111", "反相", "加一", "11010001"],
+        "topic": "資料表示",
+        "points": null
+      },
+      {
+        "id": "99-1-3",
+        "number": "1(3)",
+        "type": "short",
+        "prompt": "______ 是會感染電腦中其他合法程式的寄生程式，具有自我複製能力，並可能對受害者系統造成傷害。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "電腦病毒（computer virus）。",
+        "explanation": "病毒須依附宿主檔案或程式並複製感染；蠕蟲則通常可獨立經網路傳播。",
+        "keyPoints": ["病毒", "依附宿主", "自我複製"],
+        "topic": "資訊安全",
+        "points": null
+      },
+      {
+        "id": "99-1-4",
+        "number": "1(4)",
+        "type": "short",
+        "prompt": "很多企業建立 ______ 以控制進入電腦網路的人並保護其網路；它允許外人進入公共區域，但阻擋未經許可者進入私有網路。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "防火牆（firewall）。",
+        "explanation": "防火牆依規則檢查與允許／拒絕網路流量，可位於網路邊界或主機上；它不是所有資安問題的單一解方。",
+        "keyPoints": ["防火牆", "存取控制", "流量規則"],
+        "topic": "資訊安全",
+        "points": null
+      },
+      {
+        "id": "99-1-5",
+        "number": "1(5)",
+        "type": "calculation",
+        "prompt": "資訊檢索系統中與主題相關的文獻有 75 篇；系統傳回 45 篇，其中 30 篇相關。求查全率（Recall）與查準率（Precision）。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "Recall = 30/75 = 0.40 = 40%；Precision = 30/45 = 2/3 ≈ 66.7%。",
+        "explanation": "Recall 的分母是『全部相關文獻』；Precision 的分母是『全部檢索結果』。考場最常見失分是把兩個分母對調。",
+        "keyPoints": ["Recall=相關且取回/全部相關", "Precision=相關且取回/全部取回", "40%", "66.7%"],
+        "topic": "資訊檢索",
+        "points": null
+      },
+      {
+        "id": "99-1-6",
+        "number": "1(6)",
+        "type": "short",
+        "prompt": "具有後進先出（Last in First out）特性的資料結構稱為何？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "堆疊（stack）。",
+        "explanation": "堆疊以 push 加入、pop 取出；最後壓入的元素最先被取出。",
+        "keyPoints": ["Stack", "LIFO", "push/pop"],
+        "topic": "資料結構",
+        "points": null
+      },
+      {
+        "id": "99-1-7",
+        "number": "1(7)",
+        "type": "short",
+        "prompt": "將 Θ(n²)、Θ(lg n)、Θ(n lg n)、Θ(lg lg n) 依執行效率由高至低排列。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "Θ(lg lg n) → Θ(lg n) → Θ(n lg n) → Θ(n²)。",
+        "explanation": "當 n 足夠大時，成長率愈小代表所需時間增加得愈慢，也就是效率愈高。",
+        "keyPoints": ["lg lg n", "lg n", "n lg n", "n²"],
+        "topic": "演算法複雜度",
+        "points": null
+      },
+      {
+        "id": "99-1-8",
+        "number": "1(8)",
+        "type": "short",
+        "prompt": "使用掃瞄器將文字文件掃入電腦後，可運用 ______ 技術把影像轉成可編輯文字檔。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "OCR（Optical Character Recognition，光學字元辨識）。",
+        "explanation": "掃描只產生影像；OCR 才負責辨認字形並輸出文字。版面複雜、低解析度或罕見字會降低辨識率。",
+        "keyPoints": ["OCR", "影像轉文字", "可編輯"],
+        "topic": "多媒體與數位化",
+        "points": null
+      },
+      {
+        "id": "99-1-9",
+        "number": "1(9)",
+        "type": "short",
+        "prompt": "電腦開機時將作業系統由硬碟載入記憶體的動作稱為何？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "開機啟動／自舉（booting／bootstrapping）。",
+        "explanation": "韌體先執行 POST 與尋找開機裝置，再由 boot loader 載入作業系統核心。",
+        "keyPoints": ["Booting", "Bootstrapping", "載入作業系統"],
+        "topic": "作業系統",
+        "points": null
+      },
+      {
+        "id": "99-2",
+        "number": "2",
+        "type": "essay",
+        "prompt": "請闡述資料（Data）、資訊（Information）、知識（Knowledge）、智慧（Wisdom）的涵義及異同。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "可用 DIKW 階層作答：\n1. Data：尚未解釋的符號、量測值或事件紀錄，例如借閱時間、讀者代碼。\n2. Information：資料經整理、加上脈絡後回答『誰、何時、何地、多少』，例如某月借閱量成長 20%。\n3. Knowledge：把資訊與經驗、規則結合，能回答『如何做』，例如判斷成長來自延長開館並據此調整館藏。\n4. Wisdom：結合價值判斷、長期影響與倫理，回答『為何做、是否值得做』，例如在效率、隱私與公平間選擇政策。\n四者不是單純資料量增加，而是脈絡、解釋、可行動性與判斷深度逐層提升；低層是高層的材料，但轉換仍需人的／系統的詮釋。",
+        "explanation": "高分答案要有『原始事實→有脈絡→可行動規則→價值判斷』的層次，並用同一案例貫穿。",
+        "keyPoints": ["DIKW", "脈絡", "經驗與規則", "價值判斷", "可行動性"],
+        "topic": "資訊與知識管理",
+        "points": 10
+      },
+      {
+        "id": "99-3",
+        "number": "3",
+        "type": "essay",
+        "prompt": "以快速排序法（Quick Sort）將 25, 13, 38, 10, 69, 50, 66, 21, 55, 48 排序，寫出詳細過程；並說明最佳與最差情況及其時間數量級。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "以下採『每一子陣列第一個元素為 pivot』示範（其他正確 pivot 策略亦可）：\n[25,13,38,10,69,50,66,21,55,48]\n→ [13,10,21] |25| [38,69,50,66,55,48]\n左側： [10] |13| [21]\n右側： [] |38| [69,50,66,55,48]\n再分： [50,66,55,48] |69| []\n→ [48] |50| [66,55]\n→ [55] |66| []\n合併得 [10,13,21,25,38,48,50,55,66,69]。\n最佳情況：每次 pivot 約把資料二等分，遞迴深度 log n，每層總分割成本 n，時間 Θ(n log n)。最差情況：pivot 每次都是最小或最大值，分成 0 與 n-1，時間 Θ(n²)、遞迴深度 n。平均時間亦為 Θ(n log n)。",
+        "explanation": "題目未指定 pivot 與 partition 實作，因此實際中間陣列可能不同；只要每次分割邏輯一致且最後排序正確即可。",
+        "keyPoints": ["pivot", "partition", "10,13,21,25,38,48,50,55,66,69", "最佳 Θ(n log n)", "最差 Θ(n²)"],
+        "topic": "排序演算法",
+        "points": 15
+      },
+      {
+        "id": "99-4",
+        "number": "4",
+        "type": "essay",
+        "prompt": "解釋瀑布式軟體發展模型（Waterfall Model），並說明其階段及各階段目的。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "瀑布模型是依序完成、以前一階段成果作為下一階段輸入的生命週期模型，主要階段可寫：\n1. 可行性／規劃：釐清目標、範圍、成本、時程與風險。\n2. 需求分析：訪談使用者並形成可驗證的需求規格。\n3. 系統與軟體設計：決定架構、資料庫、介面、模組與安全設計。\n4. 實作與單元測試：撰寫各模組並驗證單一模組。\n5. 整合與系統／驗收測試：整合模組，確認功能、效能與需求符合。\n6. 部署、操作與維護：上線、修錯、調校及因環境變化修改。\n優點是文件與里程碑清楚，適合需求穩定、法規嚴謹的專案；缺點是回饋較晚，需求變更成本高。",
+        "explanation": "階段名稱可因教科書略有不同；得分核心是『順序、交付物、審查後再往下』及每階段目的。",
+        "keyPoints": ["循序階段", "需求分析", "設計", "實作", "測試", "維護", "變更成本高"],
+        "topic": "系統分析與設計",
+        "points": 10
+      },
+      {
+        "id": "99-5",
+        "number": "5",
+        "type": "essay",
+        "prompt": "Employees(Name, Address, CurrentJobID) 與 Jobs(JobID, SkillRating, Department) 先依 CurrentJobID=JobID JOIN，再選 Department='Personnel'，最後投影 Name、Address。此資料庫操作的目的為何？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "找出『目前職務屬於 Personnel（人事）部門』之所有員工的姓名與地址。SQL 可寫：SELECT e.Name, e.Address FROM Employees e JOIN Jobs j ON e.CurrentJobID = j.JobID WHERE j.Department = 'Personnel';",
+        "explanation": "先連接才能由員工的 CurrentJobID 取得職務所屬部門；SELECT（關聯代數的選擇）篩列，PROJECT（投影）取欄。",
+        "keyPoints": ["JOIN", "Personnel", "Name", "Address", "選擇與投影"],
+        "topic": "資料庫",
+        "points": 5
+      },
+      {
+        "id": "99-6",
+        "number": "6",
+        "type": "essay",
+        "prompt": "何謂 P2P？何謂 Client-Server？各舉一個應用實例。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "P2P（peer-to-peer）中各節點可同時扮演資源提供者與使用者，資源與控制較分散；例：BitTorrent 節點彼此交換檔案區塊。Client-Server 中伺服器集中提供資料或服務，客戶端送出請求並顯示結果；例：瀏覽器向 Web server 取得網頁，或圖書館 OPAC 向中央資料庫伺服器查詢。P2P 擴充與容錯可較分散但管理、信任與一致性較難；Client-Server 易集中管理與安全控管，但伺服器可能成為瓶頸或單點故障。",
+        "explanation": "不要只說『有沒有伺服器』；P2P 系統仍可能有追蹤／索引伺服器，關鍵是資料與服務角色是否集中。",
+        "keyPoints": ["對等節點", "去中心化", "集中服務", "請求/回應", "實例"],
+        "topic": "網路架構",
+        "points": 5
+      },
+      {
+        "id": "99-7",
+        "number": "7",
+        "type": "calculation",
+        "prompt": "依序將 12, 5, 88, 128, 17, 10, 33, 45, 27, 14, 64, 129 插入雜湊表：(一) 7 格、h(k)=k mod 7、以 chaining 解碰撞；(二) 13 格、h(k)=k mod 13、以 linear probing 解碰撞。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "(一) 以插入順序列鏈：0:[14]；1:[64]；2:[128]；3:[17,10,45,129]；4:[88]；5:[12,5,33]；6:[27]。（若採鏈首插入，鏈內次序反向亦正確。）\n(二) 最終 13 格：0=10，1=27，2=14，3=64，4=17，5=5，6=45，7=33，8=129，9=空，10=88，11=128，12=12。例：64 原雜湊至 12，但 12,0,1,2 皆占用，故放 3；129 由 12 往後探測至 8。",
+        "explanation": "Linear probing 每次碰撞後以 (h(k)+i) mod m 往下一格，跨過尾端後回到 0。",
+        "keyPoints": ["Separate chaining", "Linear probing", "k mod 7", "k mod 13", "回繞"],
+        "topic": "資料結構與雜湊",
+        "points": 10
+      },
+      {
+        "id": "99-8",
+        "number": "8",
+        "type": "essay",
+        "prompt": "題圖由四個 NAND gate 組成。其兩個輸入為 A、B，電路計算何種布林運算？為什麼？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "計算 XOR（互斥或）。令 P=NAND(A,B)，Q=NAND(A,P)，R=NAND(B,P)，輸出 Y=NAND(Q,R)。化簡得 Y=A⊕B：A、B 相異時為 1，相同時為 0。真值表為 00→0、01→1、10→1、11→0。",
+        "explanation": "這是經典四 NAND XOR 實作；最好以中間節點命名或真值表證明，不只寫答案。",
+        "keyPoints": ["XOR", "四個 NAND", "輸入相異輸出1", "真值表"],
+        "topic": "數位邏輯",
+        "points": 5
+      },
+      {
+        "id": "99-9",
+        "number": "9",
+        "type": "calculation",
+        "prompt": "Procedure MysteryWrite(Last, Current)：若 Current<50，先印 Current，令 Temp=Current+Last，再以 (Current,Temp) 遞迴。輸入 3 與 2 時印出何序列？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "2, 5, 7, 12, 19, 31。下一項為 50，不符合 Current<50，所以不印。",
+        "explanation": "每次參數更新為前一個 Current 與兩數之和，形成以 3、2 為起點的類 Fibonacci 序列；注意第一個被印的是 Current=2。",
+        "keyPoints": ["遞迴追蹤", "2,5,7,12,19,31", "50不印"],
+        "topic": "程式邏輯與遞迴",
+        "points": 5
+      },
+      {
+        "id": "99-10",
+        "number": "10",
+        "type": "essay",
+        "prompt": "單一關係 Name-Department-Telephone Number 與分解後的 Name-Department、Department-Telephone Number 兩關係，所能提供的資訊有何差異？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "單一關係保留『某一人對應到哪一支電話』：Jones→555-2222、Smith→555-3333。分解後只知道兩人都在 Sales，也知道 Sales 有兩支電話，卻不知道哪支屬於哪個人；若以 Department 自然連接，會產生 Jones/Smith 各配兩支電話的四筆組合，其中兩筆是虛假（spurious）tuple。這是有損分解：共同屬性 Department 不能唯一決定任一分表中的其餘屬性。若要無損，應保留 Name-Telephone 的關聯或使用能保證 lossless join 的鍵。",
+        "explanation": "分解能減少重複，但必須同時檢查無損連接與相依性保存；不能只看到欄位都還在就認為資訊沒有流失。",
+        "keyPoints": ["有損分解", "無法判定個人電話", "spurious tuples", "lossless join"],
+        "topic": "資料庫正規化",
+        "points": 5
+      }
+    ]
+  },
+  {
+    "year": 97,
+    "title": "97 學年度臺師大圖書資訊學研究所電子計算機概論",
+    "sourcePath": "sources/pdfs/97_ntnu_glis_computer_intro.pdf",
+    "questions": [
+      {
+        "id": "97-1",
+        "number": "選擇 1",
+        "type": "single",
+        "prompt": "Which virus is a malicious program that appears to be friendly?",
+        "options": [
+          {"key": "1", "text": "Bomb"},
+          {"key": "2", "text": "Trojan Horse"},
+          {"key": "3", "text": "Joke Program"},
+          {"key": "4", "text": "Polymorphic Virus"},
+          {"key": "5", "text": "None of the above"}
+        ],
+        "correctOptionKeys": ["2"],
+        "modelAnswer": "(2) Trojan Horse（木馬程式）。",
+        "explanation": "木馬偽裝成有用或無害程式，引誘使用者執行後進行未授權行為；它不以自我複製作為必要特徵。",
+        "keyPoints": ["Trojan Horse", "偽裝", "未授權行為"],
+        "topic": "資訊安全",
+        "points": 5
+      },
+      {
+        "id": "97-2",
+        "number": "選擇 2",
+        "type": "single",
+        "prompt": "Which is not a control structure for structured programming?",
+        "options": [
+          {"key": "1", "text": "Sequence structure"},
+          {"key": "2", "text": "Selection structure"},
+          {"key": "3", "text": "Goto structure"},
+          {"key": "4", "text": "Repetition structure"},
+          {"key": "5", "text": "None of the above"}
+        ],
+        "correctOptionKeys": ["3"],
+        "modelAnswer": "(3) Goto structure。",
+        "explanation": "結構化程式的三個基本控制結構是 sequence、selection、repetition；任意 goto 易形成難追蹤的控制流程。",
+        "keyPoints": ["sequence", "selection", "repetition", "goto不是基本結構"],
+        "topic": "程式設計",
+        "points": 5
+      },
+      {
+        "id": "97-3",
+        "number": "選擇 3",
+        "type": "single",
+        "prompt": "Which network device is used to connect local area networks of different protocols?",
+        "options": [
+          {"key": "1", "text": "Router"},
+          {"key": "2", "text": "Gateway"},
+          {"key": "3", "text": "Modem"},
+          {"key": "4", "text": "Hub"},
+          {"key": "5", "text": "Repeater"}
+        ],
+        "correctOptionKeys": ["2"],
+        "modelAnswer": "(2) Gateway（閘道器）。",
+        "explanation": "Gateway 可做不同協定族或應用格式的轉換；router 主要依網路層位址在可路由網路間轉送封包。",
+        "keyPoints": ["Gateway", "協定轉換"],
+        "topic": "電腦網路",
+        "points": 5
+      },
+      {
+        "id": "97-4",
+        "number": "選擇 4",
+        "type": "single",
+        "prompt": "Which is the top level data flow diagram to identify the major process?",
+        "options": [
+          {"key": "1", "text": "Entity/Relationship diagram"},
+          {"key": "2", "text": "Context diagram"},
+          {"key": "3", "text": "Process control diagram"},
+          {"key": "4", "text": "Structure chart"},
+          {"key": "5", "text": "None of the above"}
+        ],
+        "correctOptionKeys": ["2"],
+        "modelAnswer": "(2) Context diagram（環境圖／脈絡圖）。",
+        "explanation": "Context diagram 把整個系統畫成單一最高層處理程序，呈現外部實體與進出資料流。",
+        "keyPoints": ["Context diagram", "最高層 DFD", "外部實體"],
+        "topic": "系統分析",
+        "points": 5
+      },
+      {
+        "id": "97-5",
+        "number": "選擇 5",
+        "type": "single",
+        "prompt": "______ comprise an information system.",
+        "options": [
+          {"key": "1", "text": "Hardware and software"},
+          {"key": "2", "text": "Data and people"},
+          {"key": "3", "text": "Procedures"},
+          {"key": "4", "text": "All of the above"}
+        ],
+        "correctOptionKeys": ["4"],
+        "modelAnswer": "(4) All of the above。",
+        "explanation": "資訊系統包含硬體、軟體、資料、人員與程序。",
+        "keyPoints": ["資訊系統五要素"],
+        "topic": "資訊系統",
+        "points": 5
+      },
+      {
+        "id": "97-6",
+        "number": "選擇 6",
+        "type": "single",
+        "prompt": "Microsoft SQL Server is a ?",
+        "options": [
+          {"key": "1", "text": "Database system"},
+          {"key": "2", "text": "Database management system"},
+          {"key": "3", "text": "Database administrator"},
+          {"key": "4", "text": "Relational database"},
+          {"key": "5", "text": "all of the above"}
+        ],
+        "correctOptionKeys": ["2"],
+        "modelAnswer": "(2) Database management system（更精確地說是關聯式 DBMS）。",
+        "explanation": "Database 是被管理的資料集合；DBMS 是建立、查詢、更新、控制資料的軟體。SQL Server 是軟體產品，不是 DBA 人員。",
+        "keyPoints": ["SQL Server", "DBMS", "RDBMS"],
+        "topic": "資料庫",
+        "points": 5
+      },
+      {
+        "id": "97-7",
+        "number": "選擇 7",
+        "type": "single",
+        "prompt": "A computer's ______ determine(s) the category it best fits.",
+        "options": [
+          {"key": "1", "text": "size and speed"},
+          {"key": "2", "text": "processing power"},
+          {"key": "3", "text": "price"},
+          {"key": "4", "text": "all of the above"}
+        ],
+        "correctOptionKeys": ["4"],
+        "modelAnswer": "(4) all of the above。",
+        "explanation": "傳統電腦分類會綜合尺寸、速度／處理能力與價格，而非只看單一規格。",
+        "keyPoints": ["size", "speed", "processing power", "price"],
+        "topic": "計算機概論",
+        "points": 5
+      },
+      {
+        "id": "97-8",
+        "number": "選擇 8",
+        "type": "single",
+        "prompt": "When a user starts a program, the computer copies, or ______, the program from storage to memory.",
+        "options": [
+          {"key": "1", "text": "runs"},
+          {"key": "2", "text": "installs"},
+          {"key": "3", "text": "loads"},
+          {"key": "4", "text": "executes"}
+        ],
+        "correctOptionKeys": ["3"],
+        "modelAnswer": "(3) loads。",
+        "explanation": "Load 是由次級儲存載入主記憶體；install 則是把程式部署到系統中，兩者不同。",
+        "keyPoints": ["load", "storage to memory"],
+        "topic": "作業系統",
+        "points": 5
+      },
+      {
+        "id": "97-9",
+        "number": "選擇 9",
+        "type": "single",
+        "prompt": "As computers become more a part of everyday life, many people believe that ______ is/are vital to success.",
+        "options": [
+          {"key": "1", "text": "computer programming"},
+          {"key": "2", "text": "computer literacy"},
+          {"key": "3", "text": "computer ethics"},
+          {"key": "4", "text": "all of the above"}
+        ],
+        "correctOptionKeys": ["2"],
+        "modelAnswer": "(2) computer literacy（電腦素養）。",
+        "explanation": "題幹指所有人在日常生活中理解與有效使用電腦的能力，不代表人人都必須會程式設計。",
+        "keyPoints": ["computer literacy", "電腦素養"],
+        "topic": "資訊素養",
+        "points": 5
+      },
+      {
+        "id": "97-10",
+        "number": "選擇 10",
+        "type": "single",
+        "prompt": "______ is copyrighted software that is distributed at no cost for a trial period.",
+        "options": [
+          {"key": "1", "text": "Shareware"},
+          {"key": "2", "text": "Open Source software"},
+          {"key": "3", "text": "Packaged software"},
+          {"key": "4", "text": "Public-domain software"}
+        ],
+        "correctOptionKeys": ["1"],
+        "modelAnswer": "(1) Shareware（共享軟體）。",
+        "explanation": "Shareware 仍受著作權保護，常允許限時／限功能試用後付費；不是 public domain。",
+        "keyPoints": ["Shareware", "試用期", "著作權"],
+        "topic": "軟體授權",
+        "points": 5
+      },
+      {
+        "id": "97-E1",
+        "number": "問答 1",
+        "type": "calculation",
+        "prompt": "P1(到達0, CPU8, 優先4)、P2(2,5,1)、P3(3,9,3)、P4(5,4,3)。以 SRTF、Priority、Round Robin 計算平均回應時間與平均等待時間。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "先聲明假設：回應時間採『到達至首次取得 CPU』；Priority 數字小者高、可搶先、同優先 FCFS。\nSRTF Gantt：P1 0–2、P2 2–7、P4 7–11、P1 11–17、P3 17–26。首次回應=(0,0,14,2)，平均4；等待=(9,0,14,2)，平均6.25。\nPreemptive Priority：P1 0–2、P2 2–7、P3 7–16、P4 16–20、P1 20–26。首次回應=(0,0,4,11)，平均3.75；等待=(18,0,4,11)，平均8.25。\n原題沒有給 Round Robin 的 time quantum，因此 RR 無唯一數值答案。若示範採 q=1 且新到達工作先入佇列，首次回應=(0,0,1,2)，平均0.75；完成時間=(22,18,26,20)，等待=(14,11,14,11)，平均12.5。\n若課程把 response time 當 turnaround time，應另用 completion-arrival 計算；SRTF 平均12.75、上述 Priority 平均14.75。",
+        "explanation": "這題的 RR 確實漏了 time quantum，Priority 也未寫搶先規則；考場應先列假設再算，不能裝作條件完整。等待時間=完成−到達−CPU burst。",
+        "keyPoints": ["SRTF", "Priority", "Round Robin", "time quantum 缺漏", "先列假設", "waiting=turnaround-burst"],
+        "topic": "作業系統排程",
+        "points": 20
+      },
+      {
+        "id": "97-E2",
+        "number": "問答 2",
+        "type": "essay",
+        "prompt": "何謂資料庫完整性規則（integrity rules）？試舉例說明。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "完整性規則是 DBMS 為使資料保持正確、一致、有效而強制的限制。\n1. Entity integrity：主鍵須唯一且不得為 NULL。例如 STUDENT.StudentID 不可重複或空白。\n2. Referential integrity：外鍵須為 NULL（若允許）或對應到被參照表現存的主鍵。例如 LOAN.ReaderID 必須存在於 READER，刪除讀者時須拒絕、連鎖或先處理借閱紀錄。\n3. Domain integrity：欄位值必須符合型別、範圍、格式與商業規則，例如 DueDate≥LoanDate、Copies≥0、Email 格式正確。\n可由 PRIMARY KEY、FOREIGN KEY、NOT NULL、UNIQUE、CHECK、交易與 trigger 實作。",
+        "explanation": "至少寫出 entity 與 referential integrity，並各給一個資料表例子；只寫『資料不能錯』不夠。",
+        "keyPoints": ["實體完整性", "參照完整性", "定義域完整性", "主鍵", "外鍵", "約束"],
+        "topic": "資料庫",
+        "points": 10
+      },
+      {
+        "id": "97-E3",
+        "number": "問答 3",
+        "type": "essay",
+        "prompt": "題圖為 ER：員工（身分證字號、技能）與專案計畫（計畫代號、計畫經費來源）之間為 N:M『參與』。在關聯式資料庫中應如何實作？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "基本表：EMPLOYEE(EmployeeID PK)；PROJECT(ProjectID PK)。N:M 關係必須轉成交叉表 PARTICIPATION(EmployeeID FK→EMPLOYEE, ProjectID FK→PROJECT, PK(EmployeeID,ProjectID))；若參與本身有角色、時數、加入日，放在此表。題圖以雙線標示的『技能』與『計畫經費來源』若表示多值屬性，不能在單一欄塞清單，應另建 EMPLOYEE_SKILL(EmployeeID,Skill, PK兩欄) 與 PROJECT_FUNDING(ProjectID,FundingSource, PK兩欄)。如此每個值原子化、消除重複群組，並由外鍵維持參照完整性。",
+        "explanation": "看到 M:N 就先想到 junction/associative table；看到多值屬性就拆子表。",
+        "keyPoints": ["N:M", "交叉表", "複合主鍵", "外鍵", "多值屬性拆表"],
+        "topic": "ER 模型與關聯式設計",
+        "points": 20
+      }
+    ]
+  },
+  {
+    "year": 98,
+    "title": "98 學年度臺師大圖書資訊學研究所電子計算機概論",
+    "sourcePath": "sources/pdfs/98_ntnu_glis_computer_intro.pdf",
+    "questions": [
+      {
+        "id": "98-1",
+        "number": "選擇 1",
+        "type": "single",
+        "prompt": "A ______ is a legal agreement that permits users to install software on multiple computers, usually at a volume discount.",
+        "options": [
+          {"key": "A", "text": "network license"},
+          {"key": "B", "text": "server license"},
+          {"key": "C", "text": "peer license"},
+          {"key": "D", "text": "site license"}
+        ],
+        "correctOptionKeys": ["D"],
+        "modelAnswer": "D. site license（場所授權／大量授權）。",
+        "explanation": "Site license 允許一個機構或特定場所依契約在多台電腦安裝，常搭配大量折扣。",
+        "keyPoints": ["site license", "多台安裝", "大量授權"],
+        "topic": "軟體授權",
+        "points": 3
+      },
+      {
+        "id": "98-2",
+        "number": "選擇 2",
+        "type": "single",
+        "prompt": "The design of computers, devices, and media in a network, categorized as client/server or peer-to-peer, is called the ______.",
+        "options": [
+          {"key": "A", "text": "network topology"},
+          {"key": "B", "text": "network architecture"},
+          {"key": "C", "text": "network standard"},
+          {"key": "D", "text": "network protocol"}
+        ],
+        "correctOptionKeys": ["B"],
+        "modelAnswer": "B. network architecture。",
+        "explanation": "Client/server 與 peer-to-peer 是服務角色與資源配置的網路架構；topology 則描述節點與連線的形狀。",
+        "keyPoints": ["network architecture", "client/server", "peer-to-peer"],
+        "topic": "網路架構",
+        "points": 3
+      },
+      {
+        "id": "98-3",
+        "number": "選擇 3",
+        "type": "single",
+        "prompt": "The risk to a bus network is that ______.",
+        "options": [
+          {"key": "A", "text": "devices attached or detached at any point on the bus disrupt the rest of the network"},
+          {"key": "B", "text": "the failure of one device usually affects the rest of the network"},
+          {"key": "C", "text": "the bus itself might become inoperable"},
+          {"key": "D", "text": "all of the above"}
+        ],
+        "correctOptionKeys": ["C"],
+        "modelAnswer": "C. the bus itself might become inoperable。",
+        "explanation": "匯流排的共同主幹線或終端器一旦故障，整個網段可能失效；一般單一工作站故障不必然影響其餘節點，所以 B 與 D 不成立。",
+        "keyPoints": ["共同主幹", "單點故障", "bus topology"],
+        "topic": "網路拓樸",
+        "points": 3
+      },
+      {
+        "id": "98-4",
+        "number": "選擇 4",
+        "type": "single",
+        "prompt": "With virtual memory, when an operating system spends much of its time paging instead of executing application software, it is said to be ______.",
+        "options": [
+          {"key": "A", "text": "zipping"},
+          {"key": "B", "text": "compressing"},
+          {"key": "C", "text": "restoring"},
+          {"key": "D", "text": "thrashing"}
+        ],
+        "correctOptionKeys": ["D"],
+        "modelAnswer": "D. thrashing（系統抖動／顛簸）。",
+        "explanation": "工作集合超過可用實體記憶體時，頁面不斷換入換出，I/O 吃掉大部分時間而有效運算量下降。",
+        "keyPoints": ["thrashing", "page fault", "頻繁換頁"],
+        "topic": "作業系統",
+        "points": 3
+      },
+      {
+        "id": "98-5",
+        "number": "選擇 5",
+        "type": "single",
+        "prompt": "______ a disk, or reorganizing it so files are stored in contiguous sectors, speeds up disk access.",
+        "options": [
+          {"key": "A", "text": "Formatting"},
+          {"key": "B", "text": "Defragmenting"},
+          {"key": "C", "text": "Spooling"},
+          {"key": "D", "text": "Compressing"}
+        ],
+        "correctOptionKeys": ["B"],
+        "modelAnswer": "B. Defragmenting（磁碟重組）。",
+        "explanation": "磁碟重組把傳統硬碟上的檔案區塊盡量排成連續區段以減少磁頭移動；對 SSD 不應沿用此效能邏輯。",
+        "keyPoints": ["defragmentation", "連續磁區", "減少 seek"],
+        "topic": "儲存裝置",
+        "points": 3
+      },
+      {
+        "id": "98-6",
+        "number": "選擇 6",
+        "type": "single",
+        "prompt": "Two categories of software are ______.",
+        "options": [
+          {"key": "A", "text": "operating system and system software"},
+          {"key": "B", "text": "system software and utility programs"},
+          {"key": "C", "text": "utility programs and operating systems"},
+          {"key": "D", "text": "system software and application software"}
+        ],
+        "correctOptionKeys": ["D"],
+        "modelAnswer": "D. system software and application software。",
+        "explanation": "作業系統與公用程式都屬 system software；另一大類是直接協助使用者工作的 application software。",
+        "keyPoints": ["system software", "application software"],
+        "topic": "軟體概論",
+        "points": 3
+      },
+      {
+        "id": "98-7",
+        "number": "選擇 7",
+        "type": "single",
+        "prompt": "______ comprise an information system.",
+        "options": [
+          {"key": "A", "text": "Hardware and software"},
+          {"key": "B", "text": "Data and people"},
+          {"key": "C", "text": "Procedures"},
+          {"key": "D", "text": "All of the above"}
+        ],
+        "correctOptionKeys": ["D"],
+        "modelAnswer": "D. All of the above。",
+        "explanation": "資訊系統不只電腦：硬體、軟體、資料、人員與程序必須共同運作。",
+        "keyPoints": ["硬體", "軟體", "資料", "人員", "程序"],
+        "topic": "資訊系統",
+        "points": 3
+      },
+      {
+        "id": "98-8",
+        "number": "選擇 8",
+        "type": "single",
+        "prompt": "______ is a communications technology used by some outgoing mail servers.",
+        "options": [
+          {"key": "A", "text": "SMTP (simple mail transfer protocol)"},
+          {"key": "B", "text": "ARPA (advanced rural postal addresses)"},
+          {"key": "C", "text": "POP (post office protocol)"},
+          {"key": "D", "text": "HTML (hypertext mail link)"}
+        ],
+        "correctOptionKeys": ["A"],
+        "modelAnswer": "A. SMTP。",
+        "explanation": "SMTP 用於寄信與郵件伺服器之間轉送；POP3/IMAP 主要用於收信。",
+        "keyPoints": ["SMTP", "寄件", "郵件轉送"],
+        "topic": "網路應用協定",
+        "points": 3
+      },
+      {
+        "id": "98-9",
+        "number": "選擇 9",
+        "type": "single",
+        "prompt": "______ is the most common type of volatile memory.",
+        "options": [
+          {"key": "A", "text": "ROM"},
+          {"key": "B", "text": "Flash memory"},
+          {"key": "C", "text": "CMOS"},
+          {"key": "D", "text": "RAM"}
+        ],
+        "correctOptionKeys": ["D"],
+        "modelAnswer": "D. RAM。",
+        "explanation": "揮發性記憶體斷電後資料消失；主記憶體通常是 DRAM。ROM 與 flash 為非揮發性。",
+        "keyPoints": ["RAM", "揮發性", "斷電消失"],
+        "topic": "計算機組織",
+        "points": 3
+      },
+      {
+        "id": "98-10",
+        "number": "選擇 10",
+        "type": "single",
+        "prompt": "In the machine cycle, the process of translating instructions into signals the computer can execute is called ______.",
+        "options": [
+          {"key": "A", "text": "fetching"},
+          {"key": "B", "text": "decoding"},
+          {"key": "C", "text": "executing"},
+          {"key": "D", "text": "storing"}
+        ],
+        "correctOptionKeys": ["B"],
+        "modelAnswer": "B. decoding。",
+        "explanation": "機器週期常寫 fetch→decode→execute→store；decode 由控制單元解讀 opcode 與運算元。",
+        "keyPoints": ["decode", "控制單元", "機器週期"],
+        "topic": "計算機組織",
+        "points": 3
+      },
+      {
+        "id": "98-E1",
+        "number": "問答 1",
+        "type": "essay",
+        "prompt": "資料檢索結果評估中，recall（求全率）與 precision（求準率）各有何意？兩者關係為何？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "令 A 為系統取回且相關的筆數、B 為取回但不相關、C 為相關但未取回。Recall=A/(A+C)，衡量相關資料被找回的完整程度；Precision=A/(A+B)，衡量取回結果中相關資料的純度。通常放寬查詢會增加取回量、提升 recall 卻可能降低 precision；收緊查詢常相反，但這不是不可突破的數學定律，改善排序、索引或查詢可同時提升兩者。可用 F1=2PR/(P+R) 綜合評估。",
+        "explanation": "先畫 2×2 相關／不相關、取回／未取回表，再寫公式，幾乎不會把分母寫反。",
+        "keyPoints": ["Recall=A/(A+C)", "Precision=A/(A+B)", "完整性", "準確性", "權衡"],
+        "topic": "資訊檢索",
+        "points": 20
+      },
+      {
+        "id": "98-E2",
+        "number": "問答 2",
+        "type": "essay",
+        "prompt": "資料庫分析常用 ER Model 與 OO Model，試舉例並以繪圖方式說明兩者差異。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "例：圖書館借閱。ER 模型以資料與關係為中心：READER(ReaderID,Name) —< LOAN(LoanDate,DueDate) >— COPY(CopyID,Status)，實體、屬性、關係與基數清楚，通常轉成資料表與外鍵。OO 模型把狀態與行為封裝在物件：Reader 物件含 loans 與 borrow()/return()；BookCopy 含 status 與 checkout()；Loan 物件連結兩者。OO 還支援類別、繼承（例如 Person→Student/Faculty）、多型與物件識別。\n簡圖：ER：[READER] 1—N [LOAN] N—1 [COPY]；OO：Reader{attributes;borrow()} ↔ Loan ↔ BookCopy{status;checkout()}。\n差異：ER 著重持久資料結構與集合式關係，行為多由程式處理；OO 同時建模資料與方法，能表現複雜物件與繼承，但與關聯式資料庫對映可能產生 object-relational impedance mismatch。",
+        "explanation": "題目要『舉例＋圖』，只背定義會失分；用同一案例對照資料中心與物件封裝最清楚。",
+        "keyPoints": ["實體/關係/基數", "物件/方法", "封裝", "繼承", "同一案例圖示"],
+        "topic": "資料庫建模",
+        "points": 20
+      },
+      {
+        "id": "98-E3",
+        "number": "問答 3",
+        "type": "essay",
+        "prompt": "何謂螺旋模型之系統開發生命週期？",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "螺旋模型是風險驅動、反覆漸進的開發模型。每一圈通常包含：(1) 決定本輪目標、替代方案與限制；(2) 識別、分析並降低風險，必要時先做 prototype；(3) 開發並驗證本輪產品；(4) 與利害關係人評估並規劃下一輪。每圈交付更完整版本，半徑可代表累積成本、角度代表進度。優點是早期處理高風險、可吸收需求變化；缺點是管理複雜、需要風險分析能力，對小型低風險專案可能成本過高。",
+        "explanation": "關鍵不是只有『反覆』，而是每一圈由風險分析決定原型、實作與下一步。",
+        "keyPoints": ["風險驅動", "迭代", "目標與限制", "風險分析", "原型", "評估規劃"],
+        "topic": "系統分析與設計",
+        "points": 10
+      },
+      {
+        "id": "98-E4",
+        "number": "問答 4",
+        "type": "calculation",
+        "prompt": "依題目工作清單建立 PERT/CPM 圖：1訪談(2, pred 0)、2審核表單(1, pred 0)、3確認欄位(3, pred 1,2)、4建立初始原型(2, pred 3)、5開發測試資料(4, pred 3)、6開發錯誤資料(2, pred 5)、7測試原型(3, pred 4,6)、8最後調整(3, pred 7)。",
+        "options": [],
+        "correctOptionKeys": [],
+        "modelAnswer": "網路關係：Start→1(2)、2(1)；{1,2}→3(3)；3→4(2)、5(4)；5→6(2)；{4,6}→7(3)；7→8(3)→Finish。最早時程：1=0–2、2=0–1、3=2–5、4=5–7、5=5–9、6=9–11、7=11–14、8=14–17。專案最短工期 17；要徑為 0→1→3→5→6→7→8。活動 2 有 1 單位浮時，活動 4 有 4 單位浮時。",
+        "explanation": "合流節點的最早開始取所有前置工作的最大完成時間；要徑總浮時為 0。",
+        "keyPoints": ["PERT/CPM", "前置關係", "最早開始/完成", "要徑", "工期17"],
+        "topic": "專案管理",
+        "points": 20
+      }
+    ]
+  }
+]

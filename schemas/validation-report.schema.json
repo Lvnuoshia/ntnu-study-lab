@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.ntnu-study-lab.invalid/schemas/validation-report.schema.json",
+  "title": "NTNU Study Lab question bank validation report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "status",
+    "summary",
+    "coverage",
+    "integrity",
+    "duplicates",
+    "qualityGaps",
+    "warnings",
+    "errors"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "passed_with_warnings",
+        "failed"
+      ]
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceCount",
+        "parsedYearCount",
+        "questionCount",
+        "missingYearCount",
+        "errorCount",
+        "warningCount"
+      ],
+      "properties": {
+        "sourceCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "parsedYearCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "questionCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missingYearCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "errorCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "warningCount": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "coverage": {
+      "type": "object"
+    },
+    "integrity": {
+      "type": "object"
+    },
+    "duplicates": {
+      "type": "object"
+    },
+    "qualityGaps": {
+      "type": "object"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "count",
+          "message"
+        ]
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}
